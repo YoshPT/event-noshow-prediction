@@ -1,4 +1,4 @@
-# 📊 Analyzing Factors Influencing Registration No-Shows using Logistic Regression
+# 📊 Factors Associated with Registration No-Shows using A Logistic Regression Analysis
 
 **An exploratory study of the behavioral drivers of event no-shows**
 
