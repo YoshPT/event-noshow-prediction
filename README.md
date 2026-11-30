@@ -127,4 +127,4 @@ If you have your own data with the columns listed in [Data Attributes](#-data-at
 | **Association, not causation** | The data is observational, so the findings show statistical associations, not causal effects. |
 | **Limited generalizability** | The model is based on registration records from a single event. Results may differ for other organizers or event types. |
 ---
-*Developed as an senior project by Poomrat Thanapasee | Connect with me on [LinkedIn](https://www.linkedin.com/in/poomrat-thanapasee-6a99443b3/)*
+*Developed as a senior project by Poomrat Thanapasee | Connect with me on [LinkedIn](https://www.linkedin.com/in/poomrat-thanapasee-6a99443b3/)*
